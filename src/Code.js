@@ -22,7 +22,21 @@ function onOpen() {
 
 function setupGoalSettingWorkbook() {
   const spreadsheet = SpreadsheetApp.getActiveSpreadsheet();
+  buildGoalSettingWorkbook_(spreadsheet);
+  SpreadsheetApp.getUi().alert('Goal-setting workbook is ready.');
+}
 
+function setupGoalSettingWorkbookById(spreadsheetId) {
+  if (!spreadsheetId) {
+    throw new Error('A spreadsheet ID is required.');
+  }
+
+  const spreadsheet = SpreadsheetApp.openById(spreadsheetId);
+  buildGoalSettingWorkbook_(spreadsheet);
+  return `Goal-setting workbook is ready: ${spreadsheet.getName()}`;
+}
+
+function buildGoalSettingWorkbook_(spreadsheet) {
   buildGoalsSheet_(spreadsheet);
   buildMilestonesSheet_(spreadsheet);
   buildWeeklyCheckinsSheet_(spreadsheet);
@@ -30,7 +44,6 @@ function setupGoalSettingWorkbook() {
   buildDashboardSheet_(spreadsheet);
 
   spreadsheet.setActiveSheet(spreadsheet.getSheetByName(CONFIG.sheets.dashboard));
-  SpreadsheetApp.getUi().alert('Goal-setting workbook is ready.');
 }
 
 function addWeeklyCheckinRow() {

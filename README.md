@@ -72,3 +72,9 @@ npm run push
 
 After pushing, reload the Google Sheet. The **Goal Setting** menu should appear.
 Use **Goal Setting > Build / refresh workbook** to fill out the workbook tabs.
+
+To fill a Sheet directly from clasp, run:
+
+```sh
+npx clasp run setupGoalSettingWorkbookById --params '["SPREADSHEET_ID"]'
+```
