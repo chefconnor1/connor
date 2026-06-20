@@ -1,6 +1,9 @@
 {
   "timeZone": "America/New_York",
   "dependencies": {},
+  "executionApi": {
+    "access": "MYSELF"
+  },
   "exceptionLogging": "STACKDRIVER",
   "runtimeVersion": "V8",
   "oauthScopes": [
