@@ -1,0 +1,31 @@
+{
+  "name": "goal-setting-appsscript",
+  "version": "1.0.0",
+  "description": "Google Apps Script project for a goal-setting spreadsheet.",
+  "private": true,
+  "scripts": {
+    "clasp": "clasp",
+    "login": "clasp login --no-localhost",
+    "push": "clasp push",
+    "status": "clasp status",
+    "open": "clasp open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chefconnor1/connor.git"
+  },
+  "keywords": [
+    "google-apps-script",
+    "google-sheets",
+    "goals"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chefconnor1/connor/issues"
+  },
+  "homepage": "https://github.com/chefconnor1/connor#readme",
+  "devDependencies": {
+    "@google/clasp": "^3.3.0"
+  }
+}
